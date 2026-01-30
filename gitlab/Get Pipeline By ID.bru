@@ -1,0 +1,16 @@
+meta {
+  name: Get Pipeline By ID
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{CI_API_V4_URL}}/projects/748/pipelines/588166
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

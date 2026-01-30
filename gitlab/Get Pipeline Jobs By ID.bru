@@ -1,0 +1,20 @@
+meta {
+  name: Get Pipeline Jobs By ID
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{CI_API_V4_URL}}/projects/748/pipelines/588166/jobs?scope[]=failed
+  body: none
+  auth: inherit
+}
+
+params:query {
+  scope[]: failed
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

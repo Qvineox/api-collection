@@ -1,0 +1,13 @@
+meta {
+  name: gitlab
+}
+
+auth {
+  mode: apikey
+}
+
+auth:apikey {
+  key: PRIVATE-TOKEN
+  value: {{PRIVATE_TOKEN}}
+  placement: header
+}
