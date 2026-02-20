@@ -1,0 +1,20 @@
+meta {
+  name: Get Quality Gates
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{VAMPY_API_URL}}/spaces/{{VAMPY_SPACE_UUID}}/quality_gates?search=LOW
+  body: none
+  auth: inherit
+}
+
+params:query {
+  search: LOW
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

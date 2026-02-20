@@ -1,0 +1,13 @@
+meta {
+  name: naumen
+}
+
+auth {
+  mode: apikey
+}
+
+auth:apikey {
+  key: accessKey
+  value: {{NAUMEN_API_TOKEN}}
+  placement: queryparams
+}

@@ -1,0 +1,27 @@
+meta {
+  name: Recalculate Quality Gate
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{VAMPY_API_URL}}/quality_gates/:quality_gate_uuid/results?relationType=REPOSITORY&limit=100&search=ms-bff-casco&order
+  body: none
+  auth: inherit
+}
+
+params:query {
+  relationType: REPOSITORY
+  limit: 100
+  search: ms-bff-casco
+  order: 
+}
+
+params:path {
+  quality_gate_uuid: 84cb9caa-8854-419e-9ed5-c2da99f6dbc8
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

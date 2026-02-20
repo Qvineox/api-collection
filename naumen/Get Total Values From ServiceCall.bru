@@ -1,0 +1,29 @@
+meta {
+  name: Get Total Values From ServiceCall
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{NAUMEN_API_URL}}/find/totalValue/{"linkedSc": "serviceCall$3387854013"}?attrs=UUID,title,textValue,author,creationDate,linkedSc
+  body: none
+  auth: inherit
+}
+
+params:query {
+  attrs: UUID,title,textValue,author,creationDate,linkedSc
+  ~inAttr: list
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
+
+docs {
+  https://documenter.getpostman.com/view/23104587/2s8Ysrwt5W#678af8c8-a786-44fd-87c5-d0395b459080
+  
+  Примеры заявок:
+  - https://helpdesk.rgs.ru/sd/operator/#uuid:serviceCall$3387854013
+  - https://helpdesk.rgs.ru/sd/operator/#uuid:serviceCall$5111207946
+}

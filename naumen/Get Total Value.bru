@@ -1,0 +1,20 @@
+meta {
+  name: Get Total Value
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{NAUMEN_API_URL}}/get/totalValue$5111268906
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~attrs: title,textValue,UUID,linkedSc
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

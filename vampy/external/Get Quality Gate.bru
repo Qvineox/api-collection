@@ -1,0 +1,21 @@
+meta {
+  name: Get Quality Gate
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{VAMPY_API_URL}}/ext/v1/quality_gate?repository=pulse/platform/ms-vehicle&repositoryBranch=release-26-4
+  body: none
+  auth: inherit
+}
+
+params:query {
+  repository: pulse/platform/ms-vehicle
+  repositoryBranch: release-26-4
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

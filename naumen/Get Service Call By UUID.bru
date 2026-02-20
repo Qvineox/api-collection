@@ -1,0 +1,20 @@
+meta {
+  name: Get Service Call By UUID
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{NAUMEN_API_URL}}/get/serviceCall$5111207946?attrs=extNumber,clientEmployee,clientEmail,solvedByTeam,deadLineTime,resolution,state,UUID,agreement,service,typeService,metaClass,subjectTicket
+  body: none
+  auth: inherit
+}
+
+params:query {
+  attrs: extNumber,clientEmployee,clientEmail,solvedByTeam,deadLineTime,resolution,state,UUID,agreement,service,typeService,metaClass,subjectTicket
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

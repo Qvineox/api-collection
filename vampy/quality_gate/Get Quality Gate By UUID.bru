@@ -1,0 +1,20 @@
+meta {
+  name: Get Quality Gate By UUID
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{VAMPY_API_URL}}/quality_gates/:quality_gate_uuid
+  body: none
+  auth: inherit
+}
+
+params:path {
+  quality_gate_uuid: 84cb9caa-8854-419e-9ed5-c2da99f6dbc8
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

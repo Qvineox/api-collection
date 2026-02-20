@@ -1,0 +1,20 @@
+meta {
+  name: Get Repository By Slug
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{VAMPY_API_URL}}/repositories/:repositoy_uuid
+  body: none
+  auth: inherit
+}
+
+params:path {
+  repositoy_uuid: 23e312cf-030c-4ef7-a61e-776e5f4a3924
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

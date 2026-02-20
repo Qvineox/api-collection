@@ -1,0 +1,20 @@
+meta {
+  name: Run Pipeline
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{CI_API_V4_URL}}/projects/2190/pipeline?ref=main
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ref: main
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

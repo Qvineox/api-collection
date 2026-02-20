@@ -1,0 +1,28 @@
+meta {
+  name: Get Quality Gate Results
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{VAMPY_API_URL}}/quality_gates/:quality_gate_uuid/results?limit=100&search=ms-mortgage
+  body: none
+  auth: inherit
+}
+
+params:query {
+  limit: 100
+  search: ms-mortgage
+  ~offset: 0
+  ~relationType: REPOSITORY
+  ~order: 
+}
+
+params:path {
+  quality_gate_uuid: 84cb9caa-8854-419e-9ed5-c2da99f6dbc8
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
